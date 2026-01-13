@@ -10,8 +10,8 @@ taskissa on seuraavat kentät:
 - done (Boolean)
 
 sovellus käyttää kotlin funktioita tehtävälistan käsittelyyn
-addTask -> lisää tehtävälistaan tehtävä
-toggleDone -> vaihtaa tehtävän done booleania
-sortByDueDate -> järjestää listan päivämäärän mukaan ascending tai descending
-filterByDone -> filtteröi tehtävälistaan näkymään vain tehdyt tehtävät
+- addTask -> lisää tehtävälistaan tehtävä
+- toggleDone -> vaihtaa tehtävän done booleania
+- sortByDueDate -> järjestää listan päivämäärän mukaan ascending tai descending
+- filterByDone -> filtteröi tehtävälistaan näkymään vain tehdyt tehtävät
 
