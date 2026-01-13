@@ -1,5 +1,7 @@
 mobiiliohjelmointi natiiviteknologioilla viikkotehtävä 1 Kotlin-perusteet
 
+demo video: https://www.youtube.com/watch?v=OBl2uR-AT8I
+
 sovelluksen datamalli perustuu Task-data classiin, joka kuvaa yksittäistä tehtävää.
 taskissa on seuraavat kentät:
 - id (int)
